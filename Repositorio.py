@@ -42,3 +42,9 @@ class Empleado:
 
 #Se crea el empleado
 emp = Empleado(100, "Juan", "Sistemas", 3, 1000)
+
+#Prueba
+print(emp.info())
+emp.aumentar_salario(10)
+print("Salario actualizado:", emp.get_salario())
+print("Bono:", emp.calcular_bono())
