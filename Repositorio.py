@@ -1,4 +1,4 @@
-class Repositorio:
+class Empleado:
     def __init__(self,id,nombre,departamento,antiguedad,salario):
         self.__id=id
         self.__nombre=nombre
@@ -39,3 +39,6 @@ class Repositorio:
     
     def info(self):
         print(f"ID: {self.__id}, Nombre: {self.__nombre}, Departamento: {self.__departamento}, Antigüedad: {self.__antiguedad}, Salario: {self.__salario}")
+
+#Se crea el empleado
+emp = Empleado(100, "Juan", "Sistemas", 3, 1000)
