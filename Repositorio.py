@@ -28,4 +28,7 @@ class Repositorio:
         self.__antiguedad=antiguedad
     def set_salario(self,salario):
         self.__salario=salario
-        
+
+
+    def aumentar_salario(self, porcentaje):
+        self.__salario += self.__salario * (porcentaje / 100)
