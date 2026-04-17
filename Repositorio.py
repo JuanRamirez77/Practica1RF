@@ -36,3 +36,6 @@ class Repositorio:
     #Metodo para calcular bono por antiguedad
     def calcular_bono(self):
         return self.__salario * (self.__antiguedad * 0.05)
+    
+    def info(self):
+        print(f"ID: {self.__id}, Nombre: {self.__nombre}, Departamento: {self.__departamento}, Antigüedad: {self.__antiguedad}, Salario: {self.__salario}")
