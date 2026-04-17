@@ -29,6 +29,10 @@ class Repositorio:
     def set_salario(self,salario):
         self.__salario=salario
 
-
+    #Metodo para aumentar salio por cierto porcentaje
     def aumentar_salario(self, porcentaje):
-        self.__salario += self.__salario * (porcentaje / 100)
+        self.__salario += self.__salario * (porcentaje / 100) 
+
+    #Metodo para calcular bono por antiguedad
+    def calcular_bono(self):
+        return self.__salario * (self.__antiguedad * 0.05)
