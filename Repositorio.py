@@ -38,7 +38,7 @@ class Empleado:
         return self.__salario * (self.__antiguedad * 0.05)
     
     def info(self):
-        print(f"ID: {self.__id}, Nombre: {self.__nombre}, Departamento: {self.__departamento}, Antigüedad: {self.__antiguedad}, Salario: {self.__salario}")
+        return f"ID: {self.__id}, Nombre: {self.__nombre}, Departamento: {self.__departamento}, Antigüedad: {self.__antiguedad}, Salario: {self.__salario}"
 
 #Se crea el empleado
 emp = Empleado(100, "Juan", "Sistemas", 3, 1000)
