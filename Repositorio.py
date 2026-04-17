@@ -16,3 +16,16 @@ class Repositorio:
         return self.__antiguedad
     def get_salario(self):
         return self.__salario
+
+
+    def set_id(self, id):
+        self.__id=id
+    def set_nombre(self,nombre):
+        self.__nombre=nombre
+    def set_departamento(self,departamento):
+        self.__departamento=departamento
+    def set_antiguedad(self,antiguedad):
+        self.__antiguedad=antiguedad
+    def set_salario(self,salario):
+        self.__salario=salario
+        
